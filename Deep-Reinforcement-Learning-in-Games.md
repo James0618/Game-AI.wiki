@@ -38,5 +38,5 @@ Micromanagement & macromanagement tasks are main research direction of StarCraft
 - *Vinyals O , Ewalds T , Bartunov S , et al. [**StarCraft II: A New Challenge for Reinforcement Learning**](https://arxiv.org/abs/1708.04782)[J]. 2017.*
 - *Wu H , Zhang J , Huang K . [**MSC: A Dataset for Macro-Management in StarCraft II**](https://arxiv.org/abs/1710.03131)[J]. 2017.*
 - *Pang Z J , Liu R Z , Meng Z Y , et al. [**On Reinforcement Learning for Full-length Game of StarCraft**](https://arxiv.org/abs/1809.09095v1)[J]. 2018.*
-- *Zambaldi, Vinicius, Raposo, David, Santoro, Adam,et al. [**Relational Deep Reinforcement Learning**](http://arxiv.org/abs/1806.01830)[J].*
+- *Zambaldi, Vinicius, Raposo, David, Santoro, Adam,et al. [**Relational Deep Reinforcement Learning**](http://arxiv.org/abs/1806.01830)[J]. 2018.*
 
