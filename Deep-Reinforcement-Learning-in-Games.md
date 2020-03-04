@@ -16,6 +16,7 @@ Micromanagement & macromanagement tasks are main research direction of StarCraft
 ## Micromanagement
 
 - *Shao K, Zhu Y, Zhao D. [**Cooperative reinforcement learning for multiple units combat in StarCraft**](https://ieeexplore.ieee.org/abstract/document/8280949/). IEEE Symposium Series on Computational Intelligence (SSCI), 2017: 1-6.*
+
 - *Shao K，Zhu Y, Zhao D. [**StarCraft micromanagement with reinforcement learning and curriculum transfer learning**](https://arxiv.org/abs/1804.00810). IEEE Transactions on Emerging Topics in Computational Intelligence, 2018.*
 
 - *M. Samvelyan, T. Rashid, C. Schroeder de Witt, G. Farquhar, N. Nardelli, T.G.J. Rudner, C.-M. Hung, P.H.S. Torr, J. Foerster, S. Whiteson. [**The StarCraft Multi-Agent Challenge**](https://arxiv.org/abs/1902.04043), CoRR*
@@ -35,8 +36,12 @@ Micromanagement & macromanagement tasks are main research direction of StarCraft
 ## Macromanagement
 
 - *Tang Z, Zhao D, Zhu Y, Guo P. [**Reinforcement learning for build-order production in StarCraft II**](https://ieeexplore.ieee.xilesou.top/abstract/document/8426160/). International Conference on Information Society and Techology, 2018.*
+
 - *Vinyals O , Ewalds T , Bartunov S , et al. [**StarCraft II: A New Challenge for Reinforcement Learning**](https://arxiv.org/abs/1708.04782)[J]. 2017.*
+
 - *Wu H , Zhang J , Huang K . [**MSC: A Dataset for Macro-Management in StarCraft II**](https://arxiv.org/abs/1710.03131)[J]. 2017.*
+
 - *Pang Z J , Liu R Z , Meng Z Y , et al. [**On Reinforcement Learning for Full-length Game of StarCraft**](https://arxiv.org/abs/1809.09095v1)[J]. 2018.*
+
 - *Zambaldi, Vinicius, Raposo, David, Santoro, Adam,et al. [**Relational Deep Reinforcement Learning**](http://arxiv.org/abs/1806.01830)[J]. 2018.*
 
