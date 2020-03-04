@@ -1,1 +1,1 @@
-Welcome to the Game-AI wiki!
+Different kinds of games employing Deep Reinforcement Learning.
