@@ -2,7 +2,13 @@ Different kinds of games employing Deep Reinforcement Learning.
 
 # StarCraft II
 
-​		Micromanagement & macromanagement tasks are main research direction of StarCraftt II. Micromanagement task focuses on combat scenes between different players, while macromanagement task focuses on the production of players. Here are some related works. 
+Overcoming StarCraft II, a difficult RTS game, is seen as the important task to achieve Artificial General Intelligence(AGI). Researchers and community is active in overcoming this task. Here are some coding repositories for writing StarCraft II Bots.
+
+- An easy-to-use library for writing StarCraft II AI Bots (unit control): [python-sc2](https://github.com/Dentosal/python-sc2)
+- A Starcraft II machine learning environment by DeepMind(mouse operation): [pysc2](https://github.com/deepmind/pysc2)
+- Unofficial SC2 AI Wiki: [sc2ai](http://wiki.sc2ai.net/Main_Page)
+
+Micromanagement & macromanagement tasks are main research direction of StarCraftt II. Micromanagement task focuses on combat scenes between different players, while macromanagement task focuses on the production of players. Here are some related works. 
 
 
 
@@ -24,4 +30,12 @@ Different kinds of games employing Deep Reinforcement Learning.
 - *Wang W , Yang T , Liu Y , et al. [**From Few to More: Large-scale Dynamic Multiagent Curriculum Learning**](https://arxiv.org/abs/1909.02790?context=cs.MA)[J]. 2019.*
 
   
+
+## Macromanagement
+
+- *Tang Z, Zhao D, Zhu Y, Guo P. [**Reinforcement learning for build-order production in StarCraft II**](https://ieeexplore.ieee.xilesou.top/abstract/document/8426160/). International Conference on Information Society and Techology, 2018.*
+- *Vinyals O , Ewalds T , Bartunov S , et al. [**StarCraft II: A New Challenge for Reinforcement Learning**](https://arxiv.org/abs/1708.04782)[J]. 2017.*
+- *Wu H , Zhang J , Huang K . [**MSC: A Dataset for Macro-Management in StarCraft II**](https://arxiv.org/abs/1710.03131)[J]. 2017.*
+- *Pang Z J , Liu R Z , Meng Z Y , et al. [**On Reinforcement Learning for Full-length Game of StarCraft**](https://arxiv.org/abs/1809.09095v1)[J]. 2018.*
+- *Zambaldi, Vinicius, Raposo, David, Santoro, Adam,et al. [**Relational Deep Reinforcement Learning**](http://arxiv.org/abs/1806.01830)[J].*
 
