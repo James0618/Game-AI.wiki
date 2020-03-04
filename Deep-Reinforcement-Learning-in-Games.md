@@ -6,6 +6,7 @@ Overcoming StarCraft II, a difficult RTS game, is seen as the important task to 
 
 - An easy-to-use library for writing StarCraft II AI Bots (unit control): [python-sc2](https://github.com/Dentosal/python-sc2)
 - A Starcraft II machine learning environment by DeepMind(mouse operation): [pysc2](https://github.com/deepmind/pysc2)
+- A multi-agent control environment for StarCraft II: [smac](https://github.com/oxwhirl/smac)
 - Unofficial SC2 AI Wiki: [sc2ai](http://wiki.sc2ai.net/Main_Page)
 
 Micromanagement & macromanagement tasks are main research direction of StarCraftt II. Micromanagement task focuses on combat scenes between different players, while macromanagement task focuses on the production of players. Here are some related works. 
